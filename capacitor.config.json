@@ -1,0 +1,14 @@
+{
+  "appId": "com.aaroncav2.pulsarbreach",
+  "appName": "Pulsar Breach",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#060f16"
+  },
+  "plugins": {
+    "AdMob": {
+      "appId": "{{ADMOB_APP_ID}}"
+    }
+  }
+}
