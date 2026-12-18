@@ -1,9 +1,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const EXPECTED_ADMOB_APP_ID = '{{ADMOB_APP_ID}}';
-const EXPECTED_ADMOB_BANNER_ID = '{{ADMOB_BANNER_ID}}';
-const EXPECTED_ADMOB_INTERSTITIAL_ID = '{{ADMOB_INTERSTITIAL_ID}}';
+const EXPECTED_ADMOB_APP_ID = 'ca-app-pub-3803404376404349~1215123011';
+const EXPECTED_ADMOB_BANNER_ID = 'ca-app-pub-3803404376404349/8891121417';
+const EXPECTED_ADMOB_INTERSTITIAL_ID = 'ca-app-pub-3803404376404349/9985032032';
 
 const requiredFiles = [
   'www/index.html',
@@ -11,6 +11,7 @@ const requiredFiles = [
   'capacitor.config.json',
   'privacy-policy.md',
   'play/assets/icon-512.png',
+  'play/assets/capacitor-icon-foreground-1024.png',
   'play/assets/feature-graphic-1024x500.png',
   'play/assets/screenshot-1.png',
   'play/assets/screenshot-2.png'
